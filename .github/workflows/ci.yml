@@ -1,0 +1,14 @@
+name: data-train-eval
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python data/generator/generate.py --seed 1 --n 8000 --out data/train.jsonl
+      - run: python data/generator/generate.py --seed 99 --n 1500 --eval --out data/eval/eval.jsonl
+      - run: python train/train_intent.py data/train.jsonl data/eval/eval.jsonl
+      - uses: actions/upload-artifact@v4
+        with: {name: eval-report, path: eval/report.md}
