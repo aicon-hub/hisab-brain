@@ -1,0 +1,1500 @@
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "Joby എനിക്ക് 20 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "medicine spending yesterday?", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "വാടക 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "rent"}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഇന്ന് ചായ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "ഇന്നലെ യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "bought rent for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "rent"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഇന്നലെ മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "പലചരക്ക് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഇന്നലെ പെട്രോൾക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "മരുന്ന് 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "medicine"}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "bought food for 250", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "food"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ചായ 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "tea"}}
+{"text": "ഈ മാസം പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "പലചരക്ക് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "total spent on groceries yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "499 രൂപയ്ക്ക് ചായ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "tea"}}
+{"text": "total spent on fuel yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "Ravi gave me 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "വരുമാനം 120 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "ഭക്ഷണം 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "food"}}
+{"text": "ഈ മാസം ഭക്ഷണംക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "ഈ മാസം യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "ബില്ല് 1200 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "bills"}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "fuel spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "Meera gave me 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "income 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "fuel 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "fuel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "ഇന്നലെ ചായ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "45 രൂപയ്ക്ക് ചായ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "tea"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "Meera gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "499 രൂപയ്ക്ക് മരുന്ന് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "medicine"}}
+{"text": "bought bills for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "bills"}}
+{"text": "ഭക്ഷണം എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഭക്ഷണം എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "medicine 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "medicine"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "total spent on tea today", "lang": "en", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "rent 60 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "clear fuel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "കഴിഞ്ഞ മാസം ചായക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "groceries 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "groceries"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "പെട്രോൾ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "tea spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഇന്നലെ പെട്രോൾ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "കഴിഞ്ഞ മാസം പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "bought tea for 20", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "tea"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "bills 250 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "bills"}}
+{"text": "clear bills entries", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "rent spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഈ മാസം പെട്രോൾക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "income 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "വാടക 499 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "rent"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം പെട്രോൾ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "മരുന്ന് 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "medicine"}}
+{"text": "വാടക 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "rent"}}
+{"text": "tea 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "tea"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "total spent on medicine this month", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "income 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "groceries 60 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "groceries"}}
+{"text": "wipe all fuel", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "total spent on travel today", "lang": "en", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "പെട്രോൾ എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "പെട്രോൾ എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഭക്ഷണം എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "total spent on bills this month", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "rent 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "rent"}}
+{"text": "clear fuel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "wipe all fuel", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "Sana gave me 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "wipe all rent", "lang": "en", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "fuel 5000 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "fuel"}}
+{"text": "clear rent entries", "lang": "en", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "clear tea entries", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "Ravi gave me 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "ബില്ല് 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "bills"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "പലചരക്ക് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "bought fuel for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "fuel"}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഭക്ഷണം എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "income 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "യാത്ര എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഇന്ന് പെട്രോൾക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "food 499 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "food"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "വരുമാനം 499 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "വരുമാനം 120 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "income 250", "lang": "en", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "medicine 20 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "medicine"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം ബില്ല് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "wipe all food", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "fuel 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "fuel"}}
+{"text": "bought travel for 20", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "travel"}}
+{"text": "wipe all bills", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "food 120 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "food"}}
+{"text": "വരുമാനം 250 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "60 രൂപയ്ക്ക് മരുന്ന് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "medicine"}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "total spent on fuel this month", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "വരുമാനം 60 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഇന്ന് വാടക ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "വരുമാനം 1200 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 1200 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "Joby gave me 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "Anu എനിക്ക് 60 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "കഴിഞ്ഞ മാസം ചായ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ഇന്ന് ഭക്ഷണം ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "income 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "total spent on bills last month", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "Joby gave me 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "fuel 20 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "fuel"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം മരുന്ന് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "groceries 250 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "groceries"}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഇന്ന് ഭക്ഷണംക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "Meera എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "bought food for 5000", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "food"}}
+{"text": "പലചരക്ക് 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "groceries"}}
+{"text": "clear food entries", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ബില്ല് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "ബില്ല് 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "bills"}}
+{"text": "Sana gave me 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "ഈ മാസം പലചരക്ക് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഇന്നലെ ബില്ല്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "groceries spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "bought medicine for 120", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "medicine"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "വരുമാനം 5000 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "income 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "income 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ഈ മാസം ഭക്ഷണംക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "bills spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഇന്ന് പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "ഈ മാസം പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "wipe all food", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "bought food for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "food"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "bills 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "bills"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "20 രൂപയ്ക്ക് വാടക വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "rent"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഈ മാസം യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "bought rent for 120", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "rent"}}
+{"text": "ഈ മാസം ഭക്ഷണം ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "വരുമാനം 1200 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ഈ മാസം വാടകക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "പലചരക്ക് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ഈ മാസം പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "ഇന്ന് ചായക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "ഇന്ന് പലചരക്ക് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "5000 രൂപയ്ക്ക് ഭക്ഷണം വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "food"}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "bills spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "Ravi എനിക്ക് 20 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "total spent on food today", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "Anu എനിക്ക് 5000 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "ബില്ല് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "5000 രൂപയ്ക്ക് യാത്ര വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "travel"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "വരുമാനം 120 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "പെട്രോൾ എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "Ravi എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "വരുമാനം 5000 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "Joby എനിക്ക് 5000 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഈ മാസം യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "medicine spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "total spent on food last month", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "total spent on bills last month", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "Ravi gave me 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "bills 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "bills"}}
+{"text": "Joby എനിക്ക് 120 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "clear food entries", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "Ravi എനിക്ക് 60 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "clear rent entries", "lang": "en", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "total spent on food this month", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "bills spending yesterday?", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "wipe all fuel", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "bills spending today?", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "wipe all tea", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "വരുമാനം 499 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "പെട്രോൾ എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "പെട്രോൾ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "ഭക്ഷണം എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "wipe all fuel", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "rent 60 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "ഇന്നലെ പലചരക്ക് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "Ravi എനിക്ക് 45 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "20 രൂപയ്ക്ക് വാടക വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "rent"}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "ഇന്നലെ ഭക്ഷണംക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "groceries 499 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "groceries"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "Ravi gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "total spent on bills this month", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "Ravi gave me 250", "lang": "en", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "total spent on fuel today", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "total spent on tea last month", "lang": "en", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "groceries 250 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "groceries"}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "total spent on rent yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "wipe all tea", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ബില്ല് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "ഭക്ഷണം എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "wipe all fuel", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "ഇന്നലെ മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "Sana എനിക്ക് 60 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഈ മാസം ഭക്ഷണം ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "Sana gave me 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "വാടക എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "Sana എനിക്ക് 120 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "പലചരക്ക് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "1200 രൂപയ്ക്ക് യാത്ര വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "travel"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "ഭക്ഷണം എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "rent spending yesterday?", "lang": "en", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "groceries 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "groceries"}}
+{"text": "total spent on food last month", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "bought bills for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "bills"}}
+{"text": "income 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "groceries spending yesterday?", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "45 രൂപയ്ക്ക് ഭക്ഷണം വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "food"}}
+{"text": "യാത്ര 1200 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "travel"}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "income 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "Ravi gave me 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഇന്നലെ ചായക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "bought food for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "food"}}
+{"text": "ഈ മാസം ചായ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "rent 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "rent"}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "total spent on medicine this month", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "20 രൂപയ്ക്ക് മരുന്ന് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "medicine"}}
+{"text": "bills 499 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "bills"}}
+{"text": "clear tea entries", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "bought travel for 250", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "travel"}}
+{"text": "യാത്ര 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "travel"}}
+{"text": "120 രൂപയ്ക്ക് പലചരക്ക് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "groceries"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "വരുമാനം 499 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "Sana എനിക്ക് 60 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ബില്ല് 1200 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "bills"}}
+{"text": "wipe all fuel", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "total spent on bills yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "bought travel for 5000", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "travel"}}
+{"text": "total spent on groceries yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "ഈ മാസം മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "total spent on bills last month", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "clear tea entries", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "bought groceries for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "groceries"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "total spent on rent yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "total spent on medicine this month", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "Meera എനിക്ക് 250 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "വരുമാനം 499 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "wipe all food", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "Meera എനിക്ക് 120 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "wipe all tea", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "clear travel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "fuel spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "total spent on fuel yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ബില്ല് 1200 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "bills"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "വാടക എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "വരുമാനം 60 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "Anu എനിക്ക് 250 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "Joby എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "bought tea for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "tea"}}
+{"text": "1200 രൂപയ്ക്ക് ചായ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "tea"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "income 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "പലചരക്ക് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "total spent on medicine today", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "വാടക എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "Joby gave me 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "total spent on medicine yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "250 രൂപയ്ക്ക് പെട്രോൾ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "fuel"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "Joby എനിക്ക് 5000 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "ഇന്നലെ മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ഈ മാസം ഭക്ഷണംക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "fuel 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "fuel"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം മരുന്ന് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "വരുമാനം 1200 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "bought fuel for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "fuel"}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഭക്ഷണം 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "food"}}
+{"text": "ചായ എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "Sana എനിക്ക് 20 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ഇന്ന് മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "travel 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "travel"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഈ മാസം മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "bought rent for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "rent"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "Sana gave me 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "total spent on medicine last month", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ചായ 60 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "tea"}}
+{"text": "ഇന്നലെ യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "clear bills entries", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "travel 250 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "travel"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "bought medicine for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "medicine"}}
+{"text": "പലചരക്ക് 120 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "groceries"}}
+{"text": "groceries 120 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "groceries"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "bought bills for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "bills"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "പെട്രോൾ 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "fuel"}}
+{"text": "ഭക്ഷണം 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "food"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "Ravi gave me 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "fuel spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "food 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "food"}}
+{"text": "Ravi gave me 250", "lang": "en", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "45 രൂപയ്ക്ക് ബില്ല് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "bills"}}
+{"text": "bought bills for 20", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "bills"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഭക്ഷണം 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "food"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഇന്നലെ പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "clear travel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "വരുമാനം 60 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "income 250", "lang": "en", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "income 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "കഴിഞ്ഞ മാസം യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "വരുമാനം 5000 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഇന്ന് വാടക ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "വരുമാനം 120 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം ബില്ല് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "Meera gave me 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "ചായ 250 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "tea"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "499 രൂപയ്ക്ക് മരുന്ന് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "medicine"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഇന്നലെ ഭക്ഷണം ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "income 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "wipe all rent", "lang": "en", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "ഈ മാസം വാടകക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "Joby എനിക്ക് 45 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "5000 രൂപയ്ക്ക് ബില്ല് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "bills"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം ബില്ല്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "ഈ മാസം വാടക ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "rent spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഭക്ഷണം എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "ഇന്ന് മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "tea 120 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "tea"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "food spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "മരുന്ന് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "Joby gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "യാത്ര 60 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "travel"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "income 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "ഈ മാസം പലചരക്ക് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "clear tea entries", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "വരുമാനം 120 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഇന്ന് മരുന്ന് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "clear fuel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "bought fuel for 250", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "fuel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഇന്ന് മരുന്ന് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "food 499 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "food"}}
+{"text": "medicine 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "medicine"}}
+{"text": "പലചരക്ക് 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "groceries"}}
+{"text": "60 രൂപയ്ക്ക് പലചരക്ക് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "groceries"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "bought rent for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "20 രൂപയ്ക്ക് യാത്ര വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "travel"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "Joby എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "medicine 120 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "medicine"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഇന്ന് വാടകക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "45 രൂപയ്ക്ക് വാടക വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "rent"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "ഇന്ന് ചായക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "wipe all food", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "5000 രൂപയ്ക്ക് പലചരക്ക് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "groceries"}}
+{"text": "Anu gave me 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "പലചരക്ക് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "കഴിഞ്ഞ മാസം യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "5000 രൂപയ്ക്ക് മരുന്ന് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "medicine"}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ഈ മാസം മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "clear bills entries", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "ഈ മാസം ചായ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "ഈ മാസം മരുന്ന് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "വരുമാനം 60 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "total spent on rent today", "lang": "en", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "കഴിഞ്ഞ മാസം ഭക്ഷണം ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "wipe all bills", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ഈ മാസം ബില്ല്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഇന്ന് പെട്രോൾക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "rent 60 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "Sana gave me 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "income 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "clear fuel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "മരുന്ന് 5000 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "medicine"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "bought travel for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "travel"}}
+{"text": "total spent on food today", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ഇന്നലെ ഭക്ഷണം ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "45 രൂപയ്ക്ക് യാത്ര വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "travel"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ചായ 120 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "tea"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "tea spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "bills 250 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "bills"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "വരുമാനം 5000 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "ഈ മാസം യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "income 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "tea 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "tea"}}
+{"text": "വരുമാനം 250 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 60 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "Meera gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "Ravi എനിക്ക് 1200 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "income 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "bought travel for 45", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "travel"}}
+{"text": "income 250", "lang": "en", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "Ravi gave me 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഇന്നലെ യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "total spent on medicine this month", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "bought travel for 250", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "travel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഭക്ഷണം 499 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "food"}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "വാടക എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "wipe all food", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "പെട്രോൾ 499 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "fuel"}}
+{"text": "120 രൂപയ്ക്ക് മരുന്ന് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "medicine"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "medicine 5000 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "medicine"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "clear travel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "total spent on fuel today", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "bought food for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "food"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഈ മാസം ഭക്ഷണം ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "വരുമാനം 5000 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "ഇന്നലെ പെട്രോൾക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "ഇന്ന് മരുന്ന് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഇന്ന് യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "പലചരക്ക് 499 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "groceries"}}
+{"text": "fuel spending yesterday?", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "മരുന്ന് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "Meera എനിക്ക് 1200 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "clear food entries", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "Sana gave me 250", "lang": "en", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "Ravi gave me 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "groceries 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "groceries"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "Anu എനിക്ക് 1200 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "വരുമാനം 250 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "bought bills for 20", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "bills"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "bought fuel for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "fuel"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഈ മാസം യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "clear medicine entries", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "വാടക എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "bought tea for 20", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "tea"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "food spending yesterday?", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "income 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "clear travel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "Sana gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "bought fuel for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "fuel"}}
+{"text": "Joby gave me 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "Meera gave me 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം പെട്രോൾ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "വരുമാനം 250 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "rent 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "rent"}}
+{"text": "ഇന്നലെ പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "total spent on fuel this month", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "total spent on travel this month", "lang": "en", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "60 രൂപയ്ക്ക് വാടക വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഇന്നലെ മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ചായ എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "bills 499 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "bills"}}
+{"text": "income 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "Ravi എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "ഇന്നലെ ചായക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "കഴിഞ്ഞ മാസം മരുന്ന്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "total spent on groceries last month", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "Meera gave me 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "പലചരക്ക് 250 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "groceries"}}
+{"text": "Anu എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "tea spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "Meera എനിക്ക് 250 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "groceries spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "medicine spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "bought food for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "food"}}
+{"text": "499 രൂപയ്ക്ക് മരുന്ന് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "medicine"}}
+{"text": "യാത്ര 60 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "travel"}}
+{"text": "ഇന്നലെ യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "Joby gave me 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "Anu എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "Joby gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "tea 120 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "tea"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "groceries spending today?", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "wipe all travel", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "total spent on tea last month", "lang": "en", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "250 രൂപയ്ക്ക് പലചരക്ക് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "groceries"}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ഇന്ന് പെട്രോൾക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "medicine spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "കഴിഞ്ഞ മാസം പെട്രോൾ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "bought medicine for 499", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "medicine"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "total spent on medicine this month", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "മരുന്ന് 250 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "medicine"}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "medicine 20 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "medicine"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "bought tea for 120", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "tea"}}
+{"text": "fuel 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "fuel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "travel spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "Sana gave me 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "വരുമാനം 1200 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "bought travel for 499", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "travel"}}
+{"text": "bought bills for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "bills"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "clear bills entries", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "Meera എനിക്ക് 45 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "income 45", "lang": "en", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "total spent on food yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "45 രൂപയ്ക്ക് ചായ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "tea"}}
+{"text": "income 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "rent spending today?", "lang": "en", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "clear tea entries", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "Meera gave me 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "വരുമാനം 250 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "Anu gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "clear bills entries", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "clear food entries", "lang": "en", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "medicine spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "വാടക 60 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "250 രൂപയ്ക്ക് ഭക്ഷണം വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "food"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "total spent on fuel today", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "പെട്രോൾ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഈ മാസം ചായക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "tea"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "income 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "tea 499 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "tea"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "45 രൂപയ്ക്ക് പലചരക്ക് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "groceries"}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "Meera എനിക്ക് 120 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "ഭക്ഷണം 499 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "food"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ഭക്ഷണം എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "bought travel for 499", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "travel"}}
+{"text": "പലചരക്ക് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഇന്നലെ യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "travel 499 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "travel"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "Meera gave me 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "വരുമാനം 499 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "250 രൂപയ്ക്ക് ബില്ല് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "bills"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "wipe all medicine", "lang": "en", "label": "delete_filter", "slots": {"category": "medicine"}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം ഭക്ഷണംക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "പെട്രോൾ 499 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "fuel"}}
+{"text": "travel 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "travel"}}
+{"text": "വാടക എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "rent 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "rent"}}
+{"text": "total spent on bills today", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "food spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "Joby എനിക്ക് 120 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "bought bills for 499", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "bills"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "വാടക എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "total spent on food today", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "Ravi gave me 5000", "lang": "en", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "income 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "പെട്രോൾ 45 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "fuel"}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "പെട്രോൾ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "clear bills entries", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "wipe all bills", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "499 രൂപയ്ക്ക് ചായ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "tea"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "clear fuel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "travel 120 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "travel"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "പലചരക്ക് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "bought groceries for 20", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "groceries"}}
+{"text": "60 രൂപയ്ക്ക് വാടക വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "bought medicine for 499", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "medicine"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ചായ 250 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "tea"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "പലചരക്ക് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ബില്ല് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 45 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 4500}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം ബില്ല്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "rent 1200 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "rent"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "wipe all bills", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "5000 രൂപയ്ക്ക് ഭക്ഷണം വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "food"}}
+{"text": "income 60", "lang": "en", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "ഇന്ന് ബില്ല് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "clear fuel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "fuel"}}
+{"text": "income 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "enable dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "കഴിഞ്ഞ മാസം പെട്രോൾ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "വരുമാനം 250 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "bought medicine for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "medicine"}}
+{"text": "ഇന്നലെ ഭക്ഷണംക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "120 രൂപയ്ക്ക് വാടക വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "rent"}}
+{"text": "120 രൂപയ്ക്ക് പെട്രോൾ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "fuel"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "യാത്ര 5000 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 500000, "category": "travel"}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "bought tea for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "tea"}}
+{"text": "ഇന്നലെ ബില്ല്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 499 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "rent 20 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "rent"}}
+{"text": "പലചരക്ക് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "20 രൂപയ്ക്ക് പെട്രോൾ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "fuel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "20 രൂപയ്ക്ക് ചായ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "tea"}}
+{"text": "total spent on medicine this month", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "പലചരക്ക് 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "groceries"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "Sana gave me 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "tea 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "tea"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "clear travel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "ഭക്ഷണം എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "വരുമാനം 120 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "food spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "20 രൂപയ്ക്ക് യാത്ര വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "travel"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "bought bills for 60", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "bills"}}
+{"text": "medicine spending this month?", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ചായ 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "tea"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "income 120", "lang": "en", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "travel 45 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "travel"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "വരുമാനം 120 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 12000}}
+{"text": "wipe all bills", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "Meera gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "Anu എനിക്ക് 1200 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "wipe all bills", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "medicine spending yesterday?", "lang": "en", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "Anu gave me 499", "lang": "en", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "Anu gave me 20", "lang": "en", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "income 250", "lang": "en", "label": "add_income", "slots": {"amount_paise": 25000}}
+{"text": "വരുമാനം 499 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "ലൈറ്റ് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "wipe all tea", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "enable reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "മലയാളം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "വാടക 499 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 49900, "category": "rent"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "Anu എനിക്ക് 20 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "ഇന്നലെ യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "enable Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "യാത്ര എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "കഴിഞ്ഞ മാസം പലചരക്ക്ക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "income 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "clear bills entries", "lang": "en", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "groceries spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "groceries"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "വാടക 60 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "rent"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "Sana എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "clear rent entries", "lang": "en", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "food spending last month?", "lang": "en", "label": "query_spend", "slots": {"category": "food"}}
+{"text": "clear tea entries", "lang": "en", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "clear travel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "പെട്രോൾ 120 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "fuel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "rent 20 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "rent"}}
+{"text": "ഇന്ന് വാടക ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "rent"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "bills 250 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "bills"}}
+{"text": "60 രൂപയ്ക്ക് പലചരക്ക് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 6000, "category": "groceries"}}
+{"text": "വരുമാനം 5000 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 500000}}
+{"text": "Sana എനിക്ക് 60 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 6000}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "bought rent for 20", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "rent"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "change to Malayalam", "lang": "en", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഇന്നലെ യാത്ര ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "Sana gave me 1200", "lang": "en", "label": "add_income", "slots": {"amount_paise": 120000}}
+{"text": "what is the weather", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ബില്ല് എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "പലചരക്ക് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "total spent on fuel this month", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "ആനിമേഷൻ കുറയ്ക്കുക ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "കാലാവസ്ഥ എങ്ങനെ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "45 രൂപയ്ക്ക് ബില്ല് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "bills"}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "fuel 120 rupees", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "fuel"}}
+{"text": "total spent on travel last month", "lang": "en", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "250 രൂപയ്ക്ക് പലചരക്ക് വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 25000, "category": "groceries"}}
+{"text": "help", "lang": "en", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "പലചരക്ക് 20 രൂപ", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 2000, "category": "groceries"}}
+{"text": "bills spending today?", "lang": "en", "label": "query_spend", "slots": {"category": "bills"}}
+{"text": "ഹലോ ഫ്രഞ്ചിൽ പറയൂ", "lang": "ml", "label": "out_of_scope", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "clear travel entries", "lang": "en", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "ചായ എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "tea"}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "change to light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "120 രൂപയ്ക്ക് പെട്രോൾ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 12000, "category": "fuel"}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "total spent on fuel yesterday", "lang": "en", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "enable light theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "Anu എനിക്ക് 499 രൂപ തന്നു", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 49900}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "45 രൂപയ്ക്ക് പെട്രോൾ വാങ്ങി", "lang": "ml", "label": "add_expense", "slots": {"amount_paise": 4500, "category": "fuel"}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ലൈറ്റ് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "light"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "how much is left", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "മലയാളം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "language", "value": "ml"}}
+{"text": "ഈ മാസം മരുന്ന് ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "medicine"}}
+{"text": "സഹായം", "lang": "ml", "label": "help", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഡാർക്ക് തീം ആക്കൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "ഈ മാസം യാത്രക്ക് ചെലവായ തുക", "lang": "ml", "label": "query_spend", "slots": {"category": "travel"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "translate hello to French", "lang": "en", "label": "out_of_scope", "slots": {}}
+{"text": "വാടക എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "balance please", "lang": "en", "label": "query_balance", "slots": {}}
+{"text": "എത്ര ബാക്കി ഉണ്ട്", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "change to dark theme", "lang": "en", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "change to reduce motion", "lang": "en", "label": "set_setting", "slots": {"setting": "reduce_motion", "value": "on"}}
+{"text": "ബാലൻസ് പറയൂ", "lang": "ml", "label": "query_balance", "slots": {}}
+{"text": "ഇന്ന് പെട്രോൾ ചെലവ്?", "lang": "ml", "label": "query_spend", "slots": {"category": "fuel"}}
+{"text": "wipe all groceries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ഡാർക്ക് തീം ഇടൂ", "lang": "ml", "label": "set_setting", "slots": {"setting": "theme", "value": "dark"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
+{"text": "clear groceries entries", "lang": "en", "label": "delete_filter", "slots": {"category": "groceries"}}
+{"text": "ഭക്ഷണം എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "food"}}
+{"text": "യാത്ര എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "travel"}}
+{"text": "വരുമാനം 20 രൂപ", "lang": "ml", "label": "add_income", "slots": {"amount_paise": 2000}}
+{"text": "വാടക എൻട്രികൾ ഒഴിവാക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "rent"}}
+{"text": "bought groceries for 1200", "lang": "en", "label": "add_expense", "slots": {"amount_paise": 120000, "category": "groceries"}}
+{"text": "നീ എന്ത് ചെയ്യും", "lang": "ml", "label": "help", "slots": {}}
+{"text": "ബില്ല് എല്ലാം മായ്ക്കൂ", "lang": "ml", "label": "delete_filter", "slots": {"category": "bills"}}
+{"text": "what do you do", "lang": "en", "label": "help", "slots": {}}
