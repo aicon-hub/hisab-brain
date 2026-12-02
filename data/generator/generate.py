@@ -2,6 +2,10 @@
 Invented names, amounts and dates only. No real user data, ever.
 Output: JSONL, one {"text","lang","label"} per line. Money is integer paise.
 Usage: python data/generator/generate.py --seed 1 --n 5000 --out data/train.jsonl [--eval]
+
+Train and eval templates use different wording on purpose: the eval split
+measures generalization to phrasings the trainer never saw. When adding
+train templates, do not copy eval template strings.
 """
 import argparse, json, random
 
@@ -17,14 +21,53 @@ SETTINGS = [("dark theme", "ഡാർക്ക് തീം", "theme", "dark"), 
 T = {
  "train": {
   "add_expense": [("spent {a} on {c}", "{c}ക്ക് {a} രൂപ ചെലവായി"), ("add expense {a} {c}", "{a} രൂപ {c} ചെലവ് ചേർക്കൂ"),
-                  ("paid {a} for {c} {w}", "{w} {c}ക്ക് {a} രൂപ കൊടുത്തു")],
-  "add_income": [("got {a} salary", "ശമ്പളം {a} രൂപ കിട്ടി"), ("received {a} from {p}", "{p}യിൽ നിന്ന് {a} രൂപ കിട്ടി")],
-  "query_spend": [("how much did I spend on {c} {w}", "{w} {c}ക്ക് എത്ര ചെലവായി"), ("{c} total {w}", "{w} {c} ആകെ എത്ര")],
-  "query_balance": [("what is my balance", "എന്റെ ബാലൻസ് എത്ര"), ("how much money do I have", "എന്റെ കയ്യിൽ എത്ര പണം ഉണ്ട്")],
-  "set_setting": [("turn on {s}", "{s} ഓണാക്കൂ"), ("set {s}", "{s} സെറ്റ് ചെയ്യൂ")],
-  "delete_filter": [("delete all {c} entries", "എല്ലാ {c} എൻട്രികളും ഡിലീറ്റ് ചെയ്യൂ"), ("remove {c} entries {w}", "{w} {c} എൻട്രികൾ നീക്കം ചെയ്യൂ")],
-  "help": [("what can you do", "നീ എന്തൊക്കെ ചെയ്യും"), ("what is your duty", "നിന്റെ ജോലി എന്താണ്")],
-  "out_of_scope": [("tell me a joke", "ഒരു തമാശ പറയൂ"), ("who won the match", "മത്സരം ആരാണ് ജയിച്ചത്"), ("write a poem", "ഒരു കവിത എഴുതൂ")],
+                  ("paid {a} for {c} {w}", "{w} {c}ക്ക് {a} രൂപ കൊടുത്തു"),
+                  ("add {a} for {c}", "{c}വിന് {a} രൂപ"),
+                  ("spent {a} rs on {c} {w}", "{w} {c}യിൽ {a} രൂപ പോയി"),
+                  ("{a} on {c}", "{c} {a} ചെലവ് കുറിക്കൂ"),
+                  ("record expense {a} {c}", "ചെലവ് രേഖപ്പെടുത്തൂ {a} {c}"),
+                  ("{c}kku {a} roopa", "{a} roopa {c} chelavu")],
+  "add_income": [("got {a} salary", "ശമ്പളം {a} രൂപ കിട്ടി"), ("received {a} from {p}", "{p}യിൽ നിന്ന് {a} രൂപ കിട്ടി"),
+                 ("income of {a}", "വരുമാനം കിട്ടി {a} രൂപ"),
+                 ("salary came {a}", "ശമ്പളം വന്നു {a} രൂപ"),
+                 ("add income {a}", "{a} രൂപ വരവ് ചേർക്കൂ"),
+                 ("{p} sent me {a}", "{p} {a} രൂപ അയച്ചു"),
+                 ("salary {a} kitti", "income {a} roopa vannu")],
+  "query_spend": [("how much did I spend on {c} {w}", "{w} {c}ക്ക് എത്ര ചെലവായി"), ("{c} total {w}", "{w} {c} ആകെ എത്ര"),
+                  ("spending on {c}", "{c} ചെലവ് {w} എത്ര"),
+                  ("show {c} expenses", "{c} ചെലവുകൾ കാണിക്കൂ"),
+                  ("{c} expense {w}", "{w} {c}യിൽ എത്ര പോയി"),
+                  ("how much on {c}", "{c}യിൽ ചെലവ് എത്ര"),
+                  ("{c} ethra chelavu", "{w} {c} aake ethra")],
+  "query_balance": [("what is my balance", "എന്റെ ബാലൻസ് എത്ര"), ("how much money do I have", "എന്റെ കയ്യിൽ എത്ര പണം ഉണ്ട്"),
+                    ("my balance", "ബാലൻസ് കാണിക്കൂ"),
+                    ("check balance", "ബാലൻസ് നോക്കൂ"),
+                    ("money in hand", "കയ്യിലുള്ള തുക"),
+                    ("balance ethra", "balance kanikku")],
+  "set_setting": [("turn on {s}", "{s} ഓണാക്കൂ"), ("set {s}", "{s} സെറ്റ് ചെയ്യൂ"),
+                  ("switch on {s}", "{s} മാറ്റൂ"),
+                  ("make it {s}", "{s} ഓൺ ചെയ്യൂ"),
+                  ("{s} on cheyyu", "{s} set cheyyu")],
+  "delete_filter": [("delete all {c} entries", "എല്ലാ {c} എൻട്രികളും ഡിലീറ്റ് ചെയ്യൂ"), ("remove {c} entries {w}", "{w} {c} എൻട്രികൾ നീക്കം ചെയ്യൂ"),
+                    ("erase {c}", "{c} കളയൂ"),
+                    ("delete {c}", "{c} എൻട്രി ഡിലീറ്റ് ചെയ്യൂ"),
+                    ("{c} entries delete cheyyu", "{c} ellam delete cheyyu")],
+  "help": [("what can you do", "നീ എന്തൊക്കെ ചെയ്യും"), ("what is your duty", "നിന്റെ ജോലി എന്താണ്"),
+           ("help me", "സഹായം വേണം"),
+           ("i need help", "സഹായം ചെയ്യൂ"),
+           ("show commands", "കമാൻഡുകൾ കാണിക്കൂ"),
+           ("how do I use this", "ഇത് ഉപയോഗം എന്ത്"),
+           ("help cheyyu", "sahayam venam")],
+  "out_of_scope": [("tell me a joke", "ഒരു തമാശ പറയൂ"), ("who won the match", "മത്സരം ആരാണ് ജയിച്ചത്"), ("write a poem", "ഒരു കവിത എഴുതൂ"),
+                   ("what is the time", "സമയം എന്തായി"),
+                   ("news today", "വാർത്തകൾ പറയൂ"),
+                   ("play a song", "ഒരു പാട്ട് പാടൂ"),
+                   ("order food online", "ടാക്സി വിളിക്കൂ"),
+                   ("weather outside", "കാലാവസ്ഥ പറയൂ"),
+                   ("will it rain", "മഴ വരുമോ"),
+                   ("translate good morning", "ഇംഗ്ലീഷിൽ മാറ്റൂ"),
+                   ("cricket score", "വാർത്ത കാണിക്കൂ"),
+                   ("joke para", "song play cheyyu")],
  },
  "eval": {
   "add_expense": [("{c} {a} rupees", "{c} {a} രൂപ"), ("bought {c} for {a}", "{a} രൂപയ്ക്ക് {c} വാങ്ങി")],
