@@ -1,6 +1,8 @@
 """Rule-based slot extraction for hisab-brain, stdlib only.
 Pulls amount (integer paise), category and setting out of a command.
-Two passes: exact substring/word first, typo-tolerant fuzzy second.
+Passes: exact forms, Malayalam stems, fuzzy words, fuzzy sliding windows over
+the despaced text (survives dropped spaces). Digit spacing repaired first.
+A dropped or swapped digit itself is unrecoverable and stays an honest miss.
 Runs fully on-device."""
 import re, difflib
 
@@ -17,38 +19,64 @@ SETTING_FORMS = [("dark theme", "theme", "dark"), ("light theme", "theme", "ligh
                  ("ലൈറ്റ് തീം", "theme", "light"), ("ആനിമേഷൻ കുറയ്ക്കുക", "reduce_motion", "on")]
 SETTING_ML_STEM = [("ഡാർക്", "theme", "dark"), ("ലൈറ്റ്", "theme", "light"),
                    ("ആനിമേഷ", "reduce_motion", "on"), ("മലയാള", "language", "ml")]
+SETTING_ML_WORDS = [("ഡാർക്ക്", "theme", "dark"), ("ലൈറ്റ്", "theme", "light"),
+                    ("ആനിമേഷൻ", "reduce_motion", "on"), ("മലയാളം", "language", "ml")]
 
-def _cutoff(w): return 1.0 if len(w) <= 3 else (0.8 if len(w) == 4 else 0.72)
+def _ratio(a, b):
+    return difflib.SequenceMatcher(None, a, b).ratio()
 
-def _fuzzy(words, target):
+def _cutoff(w): return 1.0 if len(w) <= 3 else (0.75 if len(w) <= 5 else 0.72)
+
+def _fuzzy_word(words, target):
     c = _cutoff(target)
-    return any(difflib.SequenceMatcher(None, w, target).ratio() >= c for w in words)
+    return any(_ratio(w, target) >= c for w in words)
+
+def _fuzzy_window(despaced, target):
+    c = _cutoff(target)
+    n = len(target)
+    best = 0.0
+    for k in (n - 1, n, n + 1):
+        if k < 2 or k > len(despaced): continue
+        for i in range(0, len(despaced) - k + 1):
+            r = _ratio(despaced[i:i+k], target)
+            if r > best: best = r
+            if best >= c: return True
+    return best >= c
 
 def extract(text):
-    t = " " + text.lower() + " "
+    repaired = re.sub(r"(?<=\d)\s+(?=\d)", "", text)
+    t = " " + repaired.lower() + " "
     words = t.split()
+    despaced = " ".join(words)
+    despaced = despaced.replace(" ", "")
     slots = {}
     m = re.search(r"₹?\s*(\d+)", t)
     if m: slots["amount_paise"] = int(m.group(1)) * 100
-    # category: exact first, fuzzy fallback
     for name, forms in CATS.items():
         if any(f in t for f in forms):
             slots["category"] = name; break
     else:
         for name, forms in CATS.items():
             latin = [f for f in forms if f.isascii()]
-            if CATS_ML_STEM[name] in t or any(_fuzzy(words, f) for f in latin):
+            ml = [f for f in forms if not f.isascii()]
+            if CATS_ML_STEM[name] in t: slots["category"] = name; break
+            if any(_fuzzy_word(words, f) for f in latin): slots["category"] = name; break
+            if any(_fuzzy_word(words, f) for f in ml): slots["category"] = name; break
+            if any(len(f) >= 4 and _fuzzy_window(despaced, f) for f in latin):
                 slots["category"] = name; break
-    # setting: exact first, fuzzy fallback
     for label, setting, value in SETTING_FORMS:
         if label in t:
             slots["setting"] = setting; slots["value"] = value; break
     else:
-        for key, setting, value in SETTING_KEYS:
-            if _fuzzy(words, key):
+        for stem, setting, value in SETTING_ML_STEM:
+            if stem in t:
                 slots["setting"] = setting; slots["value"] = value; break
         else:
-            for stem, setting, value in SETTING_ML_STEM:
-                if stem in t:
+            for key, setting, value in SETTING_KEYS:
+                if key in despaced or _fuzzy_word(words, key) or _fuzzy_window(despaced, key):
                     slots["setting"] = setting; slots["value"] = value; break
+            else:
+                for w, setting, value in SETTING_ML_WORDS:
+                    if _fuzzy_word(words, w):
+                        slots["setting"] = setting; slots["value"] = value; break
     return slots
