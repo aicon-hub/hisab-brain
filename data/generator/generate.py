@@ -26,24 +26,37 @@ T = {
                   ("spent {a} rs on {c} {w}", "{w} {c}യിൽ {a} രൂപ പോയി"),
                   ("{a} on {c}", "{c} {a} ചെലവ് കുറിക്കൂ"),
                   ("record expense {a} {c}", "ചെലവ് രേഖപ്പെടുത്തൂ {a} {c}"),
-                  ("{c}kku {a} roopa", "{a} roopa {c} chelavu")],
+                  ("{c}kku {a} roopa", "{a} roopa {c} chelavu"),
+                  ("{c} cost {a}", "{a} രൂപ നഷ്ടമായി"),
+                  ("spent {a} more on {c}", "{c}യ്ക്ക് വീണ്ടും {a} രൂപ പോയി")],
   "add_income": [("got {a} salary", "ശമ്പളം {a} രൂപ കിട്ടി"), ("received {a} from {p}", "{p}യിൽ നിന്ന് {a} രൂപ കിട്ടി"),
                  ("income of {a}", "വരുമാനം കിട്ടി {a} രൂപ"),
                  ("salary came {a}", "ശമ്പളം വന്നു {a} രൂപ"),
                  ("add income {a}", "{a} രൂപ വരവ് ചേർക്കൂ"),
                  ("{p} sent me {a}", "{p} {a} രൂപ അയച്ചു"),
-                 ("salary {a} kitti", "income {a} roopa vannu")],
+                 ("salary {a} kitti", "income {a} roopa vannu"),
+                  ("{a} received {w}", "{w} {a} രൂപ ലഭിച്ചു"),
+                  ("credit of {a}", "ക്രെഡിറ്റ് {a} രൂപ"),
+                  ("{a} credited", "{a} രൂപ ക്രെഡിറ്റ് ആയി")],
   "query_spend": [("how much did I spend on {c} {w}", "{w} {c}ക്ക് എത്ര ചെലവായി"), ("{c} total {w}", "{w} {c} ആകെ എത്ര"),
                   ("spending on {c}", "{c} ചെലവ് {w} എത്ര"),
                   ("show {c} expenses", "{c} ചെലവുകൾ കാണിക്കൂ"),
                   ("{c} expense {w}", "{w} {c}യിൽ എത്ര പോയി"),
                   ("how much on {c}", "{c}യിൽ ചെലവ് എത്ര"),
-                  ("{c} ethra chelavu", "{w} {c} aake ethra")],
+                  ("{c} ethra chelavu", "{w} {c} aake ethra"),
+                  ("expenses on {c}", "{c} ഖർച്ച് എത്ര"),
+                  ("{c} expenses", "{c} ചെലവ് കാണൂ"),
+                  ("what did {c} cost {w}", "{w} {c}യ്ക്ക് പോയ തുക"),
+                  ("how much for {c} {w}", "{c}വേണ്ടി {w} എത്ര ചെലവായി"),
+                  ("total expenses {c}", "{c}യുടെ ചെലവുകൾ ആകെ")],
   "query_balance": [("what is my balance", "എന്റെ ബാലൻസ് എത്ര"), ("how much money do I have", "എന്റെ കയ്യിൽ എത്ര പണം ഉണ്ട്"),
                     ("my balance", "ബാലൻസ് കാണിക്കൂ"),
                     ("check balance", "ബാലൻസ് നോക്കൂ"),
                     ("money in hand", "കയ്യിലുള്ള തുക"),
-                    ("balance ethra", "balance kanikku")],
+                    ("balance ethra", "balance kanikku"),
+                  ("how much remains", "എത്ര ശേഷിക്കുന്നു"),
+                  ("what is left", "ബാക്കി എത്ര രൂപ"),
+                  ("remaining money", "ശേഷിക്കുന്ന പണം")],
   "set_setting": [("turn on {s}", "{s} ഓണാക്കൂ"), ("set {s}", "{s} സെറ്റ് ചെയ്യൂ"),
                   ("switch on {s}", "{s} മാറ്റൂ"),
                   ("make it {s}", "{s} ഓൺ ചെയ്യൂ"),
@@ -51,13 +64,21 @@ T = {
   "delete_filter": [("delete all {c} entries", "എല്ലാ {c} എൻട്രികളും ഡിലീറ്റ് ചെയ്യൂ"), ("remove {c} entries {w}", "{w} {c} എൻട്രികൾ നീക്കം ചെയ്യൂ"),
                     ("erase {c}", "{c} കളയൂ"),
                     ("delete {c}", "{c} എൻട്രി ഡിലീറ്റ് ചെയ്യൂ"),
-                    ("{c} entries delete cheyyu", "{c} ellam delete cheyyu")],
+                    ("{c} entries delete cheyyu", "{c} ellam delete cheyyu"),
+                  ("forget all {c}", "{c} മറന്ന് കളയൂ"),
+                  ("drop {c} entries", "{c} എൻട്രി ഡ്രോപ്പ് ചെയ്യൂ"),
+                  ("remove all {c} records", "{c} രേഖകൾ ഡിലീറ്റ് ചെയ്യൂ"),
+                  ("wipe {c} entries", "{c}യിലെ എല്ലാം മായ്ക്ക് കളയൂ")],
   "help": [("what can you do", "നീ എന്തൊക്കെ ചെയ്യും"), ("what is your duty", "നിന്റെ ജോലി എന്താണ്"),
            ("help me", "സഹായം വേണം"),
            ("i need help", "സഹായം ചെയ്യൂ"),
            ("show commands", "കമാൻഡുകൾ കാണിക്കൂ"),
            ("how do I use this", "ഇത് ഉപയോഗം എന്ത്"),
-           ("help cheyyu", "sahayam venam")],
+           ("help cheyyu", "sahayam venam"),
+                  ("show me the options", "ഓപ്ഷൻസ് കാണിക്കൂ"),
+                  ("i need guidance", "വഴി കാണിച്ച് തരൂ"),
+                  ("guide", "ഗൈഡ് തരൂ"),
+                  ("how to use", "ഉപയോഗിക്കാൻ പറയൂ")],
   "out_of_scope": [("tell me a joke", "ഒരു തമാശ പറയൂ"), ("who won the match", "മത്സരം ആരാണ് ജയിച്ചത്"), ("write a poem", "ഒരു കവിത എഴുതൂ"),
                    ("what is the time", "സമയം എന്തായി"),
                    ("news today", "വാർത്തകൾ പറയൂ"),
@@ -67,7 +88,14 @@ T = {
                    ("will it rain", "മഴ വരുമോ"),
                    ("translate good morning", "ഇംഗ്ലീഷിൽ മാറ്റൂ"),
                    ("cricket score", "വാർത്ത കാണിക്കൂ"),
-                   ("joke para", "song play cheyyu")],
+                   ("joke para", "song play cheyyu"),
+                  ("i feel sad", "എനിക്ക് വിഷമം തോന്നുന്നു"),
+                  ("i am tired", "എനിക്ക് ക്ഷീണം ഉണ്ട്"),
+                  ("calculate 5 plus 5", "ഗണിതം ചെയ്ത് തരൂ"),
+                  ("what is 10 plus 5", "രണ്ട് കൂടി മൂന്ന് എത്ര"),
+                  ("book tickets", "ട്രെയിൻ ടിക്കറ്റ് എടുക്കൂ"),
+                  ("movie time", "സിനിമ സമയം എത്ര"),
+                  ("call my mother", "അച്ഛനെ വിളിക്കൂ")],
  },
  "eval": {
   "add_expense": [("{c} {a} rupees", "{c} {a} രൂപ"), ("bought {c} for {a}", "{a} രൂപയ്ക്ക് {c} വാങ്ങി")],
@@ -78,6 +106,25 @@ T = {
   "delete_filter": [("clear {c} entries", "{c} എൻട്രികൾ ഒഴിവാക്കൂ"), ("wipe all {c}", "{c} എല്ലാം മായ്ക്കൂ")],
   "help": [("help", "സഹായം"), ("what do you do", "നീ എന്ത് ചെയ്യും")],
   "out_of_scope": [("what is the weather", "കാലാവസ്ഥ എങ്ങനെ"), ("translate hello to French", "ഹലോ ഫ്രഞ്ചിൽ പറയൂ")],
+ },
+ # Wider second eval: another wording set, kept separate so the seed-99
+ # numbers stay comparable across iterations. Do not copy these strings
+ # into train templates either.
+ "evalwide": {
+  "add_expense": [("{c} cost me {a}", "{c}യ്ക്കായി {a} രൂപ മുടക്കി"), ("{a} rs {c}", "{c} കാശ് {a} ചെലവ്"),
+                  ("spent {a} in {c}", "{w} {c}യ്ക്ക് {a} രൂപ പോയി")],
+  "add_income": [("{a} came in", "{a} രൂപ കയ്യിൽ വന്നു"), ("credit {a}", "{a} രൂപ അക്കൗണ്ടിൽ വന്നു"),
+                 ("my salary is {a}", "{w} {a} രൂപ ശമ്പളം കിട്ടി")],
+  "query_spend": [("what did I spend on {c}", "{c}യിൽ മുടക്കിയത് എത്ര"), ("expenses for {c}", "{c} ചെലവുകൾ എത്ര വന്നു"),
+                  ("{c} how much {w}", "{w} {c} ക് എത്ര പോയി")],
+  "query_balance": [("what remains", "ഇനി എത്ര ഉണ്ട്"), ("show my balance", "നിലവിലെ ബാക്കി എത്ര"),
+                    ("current balance", "ബാക്കി തുക കാണിക്കൂ")],
+  "set_setting": [("i want {s}", "{s} വേണം"), ("activate {s}", "{s} പ്രവർത്തിപ്പിക്കൂ")],
+  "delete_filter": [("drop {c} records", "{c} രേഖകൾ നീക്കൂ"), ("forget {c}", "{c} എൻട്രികൾ മായ്ക്കൂ")],
+  "help": [("how does this work", "ഇത് എങ്ങനെ വർക്ക് ചെയ്യും"), ("guide me", "ഗൈഡ് ചെയ്യൂ"),
+           ("what are the options", "ഓപ്ഷനുകൾ എന്തൊക്കെ")],
+  "out_of_scope": [("sing a song", "സിനിമ ടിക്കറ്റ് ബുക്ക് ചെയ്യൂ"), ("book movie tickets", "എനിക്ക് വിഷമം ഉണ്ട്"),
+                   ("what is 25 plus 30", "രാവിലെ എന്റെ അമ്മയെ വിളിക്കൂ")],
  }}
 
 def make(rng, split):
@@ -99,8 +146,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=1); ap.add_argument("--n", type=int, default=5000)
     ap.add_argument("--out", required=True); ap.add_argument("--eval", action="store_true")
+    ap.add_argument("--evalwide", action="store_true")
     a = ap.parse_args()
+    split = "evalwide" if a.evalwide else ("eval" if a.eval else "train")
     rng = random.Random(a.seed)
     with open(a.out, "w", encoding="utf-8") as f:
         for _ in range(a.n):
-            f.write(json.dumps(make(rng, "eval" if a.eval else "train"), ensure_ascii=False) + "\n")
+            f.write(json.dumps(make(rng, split), ensure_ascii=False) + "\n")
