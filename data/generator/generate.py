@@ -35,7 +35,8 @@ T = {
                   ("{c} cost {a}", "{a} രൂപ നഷ്ടമായി"),
                   ("spent {a} more on {c}", "{c}യ്ക്ക് വീണ്ടും {a} രൂപ പോയി"),
                   ("that {c} set me back {a}", "{c}വേണ്ടി {a} രൂപ പോയി"),
-                  ("money went for {c}", "{c}യിൽ {a} രൂപ ചെലവാക്കി")],
+                  ("money went for {c}", "{c}യിൽ {a} രൂപ ചെലവാക്കി"),
+                  ("{a} went to {c}", "{c}യ്ക്കായി {a} രൂപ ചെലവ്")],
   "add_income": [("got {a} salary", "ശമ്പളം {a} രൂപ കിട്ടി"), ("received {a} from {p}", "{p}യിൽ നിന്ന് {a} രൂപ കിട്ടി"),
                  ("income of {a}", "വരുമാനം കിട്ടി {a} രൂപ"),
                  ("salary came {a}", "ശമ്പളം വന്നു {a} രൂപ"),
@@ -74,7 +75,9 @@ T = {
                   ("{s} on cheyyu", "{s} set cheyyu"),
                   ("make {s} active", "{s} സജ്ജമാക്കൂ"),
                   ("start using {s}", "{s} ഉപയോഗിച്ച് തുടങ്ങൂ"),
-                  ("open {s} mode", "{s} മോഡ് തുറക്കൂ")],
+                  ("open {s} mode", "{s} മോഡ് തുറക്കൂ"),
+                  ("i need {s}", "എനിക്ക് {s} വേണം"),
+                  ("apply {s}", "{s} പ്രയോഗിക്കൂ")],
   "delete_filter": [("delete all {c} entries", "എല്ലാ {c} എൻട്രികളും ഡിലീറ്റ് ചെയ്യൂ"), ("remove {c} entries {w}", "{w} {c} എൻട്രികൾ നീക്കം ചെയ്യൂ"),
                     ("erase {c}", "{c} കളയൂ"),
                     ("delete {c}", "{c} എൻട്രി ഡിലീറ്റ് ചെയ്യൂ"),
@@ -82,7 +85,9 @@ T = {
                   ("forget all {c}", "{c} മറന്ന് കളയൂ"),
                   ("drop {c} entries", "{c} എൻട്രി ഡ്രോപ്പ് ചെയ്യൂ"),
                   ("remove all {c} records", "{c} രേഖകൾ ഡിലീറ്റ് ചെയ്യൂ"),
-                  ("wipe {c} entries", "{c}യിലെ എല്ലാം മായ്ക്ക് കളയൂ")],
+                  ("wipe {c} entries", "{c}യിലെ എല്ലാം മായ്ക്ക് കളയൂ"),
+                  ("forget the {c} ones", "{c} മറന്നേക്കൂ"),
+                  ("clear all {c}", "{c} ക്ലിയർ ചെയ്യൂ")],
   "help": [("what can you do", "നീ എന്തൊക്കെ ചെയ്യും"), ("what is your duty", "നിന്റെ ജോലി എന്താണ്"),
            ("help me", "സഹായം വേണം"),
            ("i need help", "സഹായം ചെയ്യൂ"),
@@ -95,7 +100,10 @@ T = {
                   ("how to use", "ഉപയോഗിക്കാൻ പറയൂ"),
                   ("show help", "സഹായം കാണിക്കൂ"),
                   ("assist me", "എന്നെ സഹായിക്കൂ"),
-                  ("what are your skills", "നീ എന്ത് ചെയ്യാനറിയും")],
+                  ("what are your skills", "നീ എന്ത് ചെയ്യാനറിയും"),
+                  ("how does it work", "ഇതിന്റെ വർക്കിംഗ് എന്താണ്"),
+                  ("show me how", "ചെയ്യുന്ന രീതി കാണിക്കൂ"),
+                  ("explain the app", "ആപ്പ് മനസ്സിലാക്കിത്തരൂ")],
   "out_of_scope": [("tell me a joke", "ഒരു തമാശ പറയൂ"), ("who won the match", "മത്സരം ആരാണ് ജയിച്ചത്"), ("write a poem", "ഒരു കവിത എഴുതൂ"),
                    ("what is the time", "സമയം എന്തായി"),
                    ("news today", "വാർത്തകൾ പറയൂ"),
@@ -215,4 +223,5 @@ if __name__ == "__main__":
                 for _ in range(max(1, a.noise_passes)):
                     row["text"] = mutate(rng, row["text"])
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
 
