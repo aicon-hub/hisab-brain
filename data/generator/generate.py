@@ -157,14 +157,18 @@ T = {
 # Manglish (Malayalam in Latin script). Train and eval sets differ on purpose.
 MG = {
  "train": {
-  "add_expense": ["{c} {a} roopa kazhinju", "{a} roopa {c}il poayi", "{c}kk {a} poyi"],
+  "add_expense": ["{c} {a} roopa kazhinju", "{a} roopa {c}il poayi", "{c}kk {a} poyi",
+                  "{c}yil {a} roopa poyi", "{a} {c}kk koduthu"],
   "add_income": ["{a} roopa kitti", "salary vannu {a}", "{p} {a} ayachu"],
   "query_spend": ["{c} ethra {w}", "{c} chelavu kanikku", "{w} {c} ethra poyi"],
-  "query_balance": ["balance kanikku", "ethra baaki", "kaikayil ethra undu"],
+  "query_balance": ["balance kanikku", "ethra baaki", "kaikayil ethra undu",
+                    "mottham ethra", "kayyil ethra roopa"],
   "set_setting": ["{s} on akku", "{s} venam"],
   "delete_filter": ["{c} delete cheyyu", "{c} entries neekku", "{c} maykku", "{c} ellam mayakku"],
-  "help": ["help venam", "entha cheyyan pattuka", "commands kanikku"],
-  "out_of_scope": ["pattu paadu", "joke parayuu", "weather engane"],
+  "help": ["help venam", "entha cheyyan pattuka", "commands kanikku",
+           "enne sahayikkoo", "entha pani cheyyum", "sahayi kaanikku"],
+  "out_of_scope": ["pattu paadu", "joke parayuu", "weather engane",
+                   "news parayu", "cricket score parayu", "kathha parayu"],
  },
  "eval": {
   "add_expense": ["{c}yil {a} mutakki", "{a} {c} spent"],
@@ -223,5 +227,6 @@ if __name__ == "__main__":
                 for _ in range(max(1, a.noise_passes)):
                     row["text"] = mutate(rng, row["text"])
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
 
 
