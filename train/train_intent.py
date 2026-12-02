@@ -28,16 +28,26 @@ def predict(m, text):
     z = sum(math.exp(v - scores[best]) for v in scores.values())
     return best, 1 / z
 
-if __name__ == "__main__":
-    tr = load(sys.argv[1]); ev = load(sys.argv[2]); m = train(tr)
+def evaluate(m, ev):
     ok = collections.Counter(); n = collections.Counter(); bylang = collections.defaultdict(lambda: [0, 0])
     for r in ev:
         p, _ = predict(m, r["text"]); n[r["label"]] += 1; bylang[r["lang"]][1] += 1
         if p == r["label"]: ok[r["label"]] += 1; bylang[r["lang"]][0] += 1
-    acc = sum(ok.values()) / len(ev)
-    lines = [f"# Eval report\n\nOverall accuracy: {acc:.3f} on {len(ev)} held-out commands (different wording from training).\n"]
-    for l, (a, b) in bylang.items(): lines.append(f"- {l}: {a/b:.3f}")
-    lines.append("\n| label | accuracy |\n|---|---|")
-    for l in sorted(n): lines.append(f"| {l} | {ok[l]/n[l]:.3f} |")
+    return ok, n, bylang
+
+if __name__ == "__main__":
+    tr = load(sys.argv[1]); m = train(tr)
+    names = sys.argv[2].split(",")
+    lines = ["# Eval report\n"]
+    for i, path in enumerate(names):
+        ev = load(path)
+        ok, n, bylang = evaluate(m, ev)
+        acc = sum(ok.values()) / len(ev)
+        label = "held-out set" if i == 0 else "wide held-out set"
+        lines.append(f"## {label}: {acc:.3f} on {len(ev)} commands (different wording from training).\n")
+        for l, (a, b) in bylang.items(): lines.append(f"- {l}: {a/b:.3f}")
+        lines.append("\n| label | accuracy |\n|---|---|")
+        for l in sorted(n): lines.append(f"| {l} | {ok[l]/n[l]:.3f} |")
+        lines.append("")
     import os; os.makedirs("eval", exist_ok=True)
     open("eval/report.md", "w").write("\n".join(lines) + "\n"); print("\n".join(lines))
