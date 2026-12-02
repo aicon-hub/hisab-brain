@@ -64,6 +64,18 @@ def extract(text):
             if form in t:
                 slots["amount_paise"] = value * 100
                 break
+        else:
+            best, bv = 0.0, None
+            for form, value in NUMWORDS:
+                f = form.replace(" ", "")
+                if len(f) < 5: continue
+                n = len(f)
+                for k in (n - 1, n, n + 1):
+                    for i in range(0, max(0, len(despaced) - k + 1)):
+                        r = _ratio(despaced[i:i+k], f)
+                        if r > best: best, bv = r, value
+            if best >= 0.8:
+                slots["amount_paise"] = bv * 100
     for name, forms in CATS.items():
         if any(f in t for f in forms):
             slots["category"] = name; break
@@ -92,4 +104,5 @@ def extract(text):
                     if _fuzzy_word(words, w):
                         slots["setting"] = setting; slots["value"] = value; break
     return slots
+
 
