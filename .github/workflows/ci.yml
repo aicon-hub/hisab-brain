@@ -23,5 +23,7 @@ jobs:
       - run: python data/generator/noise.py data/eval/eval_mg.jsonl data/eval/eval_mgnoisy3.jsonl --seed 23
       - run: python data/generator/noise.py data/eval/eval_mg.jsonl data/eval/eval_mgnoisy4.jsonl --seed 24
       - run: python train/train_intent.py data/train.jsonl data/eval/eval.jsonl,data/eval/eval_wide.jsonl,data/eval/eval_noisy.jsonl,data/eval/eval_noisy2.jsonl,data/eval/eval_noisy3.jsonl,data/eval/eval_noisy8.jsonl,data/eval/eval_mg.jsonl,data/eval/eval_mgnoisy.jsonl,data/eval/eval_mgnoisy2.jsonl,data/eval/eval_mgnoisy3.jsonl,data/eval/eval_mgnoisy4.jsonl
+      - run: python train/eval_slots.py data/eval/eval.jsonl,data/eval/eval_wide.jsonl,data/eval/eval_noisy.jsonl,data/eval/eval_noisy2.jsonl,data/eval/eval_noisy3.jsonl,data/eval/eval_noisy8.jsonl,data/eval/eval_mg.jsonl,data/eval/eval_mgnoisy.jsonl,data/eval/eval_mgnoisy2.jsonl,data/eval/eval_mgnoisy3.jsonl,data/eval/eval_mgnoisy4.jsonl
       - uses: actions/upload-artifact@v4
         with: {name: eval-report, path: eval/report.md}
+
