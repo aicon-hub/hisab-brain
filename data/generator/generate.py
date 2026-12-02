@@ -8,6 +8,11 @@ measures generalization to phrasings the trainer never saw. When adding
 train templates, do not copy eval template strings.
 """
 import argparse, json, random
+try:
+    from noise import mutate
+except ImportError:
+    def mutate(rng, text):
+        return text
 
 CATS = [("food", "ഭക്ഷണം"), ("tea", "ചായ"), ("travel", "യാത്ര"), ("bills", "ബില്ല്"),
         ("groceries", "പലചരക്ക്"), ("fuel", "പെട്രോൾ"), ("rent", "വാടക"), ("medicine", "മരുന്ന്")]
@@ -147,9 +152,14 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=1); ap.add_argument("--n", type=int, default=5000)
     ap.add_argument("--out", required=True); ap.add_argument("--eval", action="store_true")
     ap.add_argument("--evalwide", action="store_true")
+    ap.add_argument("--noise-frac", type=float, default=0.0,
+                    help="fraction of train rows to typo-mutate (data augmentation)")
     a = ap.parse_args()
     split = "evalwide" if a.evalwide else ("eval" if a.eval else "train")
     rng = random.Random(a.seed)
     with open(a.out, "w", encoding="utf-8") as f:
         for _ in range(a.n):
-            f.write(json.dumps(make(rng, split), ensure_ascii=False) + "\n")
+            row = make(rng, split)
+            if split == "train" and a.noise_frac > 0 and rng.random() < a.noise_frac:
+                row["text"] = mutate(rng, row["text"])
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
