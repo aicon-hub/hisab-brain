@@ -171,3 +171,105 @@
 | query_spend | 1.000 |
 | set_setting | 1.000 |
 
+
+# Slot extraction
+
+## eval: slot accuracy on 945 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 1.000 |
+| category | 1.000 |
+| setting | 1.000 |
+| value | 1.000 |
+
+## eval wide: slot accuracy on 1251 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 1.000 |
+| category | 1.000 |
+| setting | 1.000 |
+| value | 1.000 |
+
+## eval noisy: slot accuracy on 1251 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.891 |
+| category | 0.866 |
+| setting | 0.709 |
+| value | 0.709 |
+
+## eval noisy2: slot accuracy on 1251 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.896 |
+| category | 0.896 |
+| setting | 0.729 |
+| value | 0.729 |
+
+## eval noisy3: slot accuracy on 1251 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.893 |
+| category | 0.894 |
+| setting | 0.749 |
+| value | 0.749 |
+
+## eval noisy8: slot accuracy on 1251 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.906 |
+| category | 0.902 |
+| setting | 0.721 |
+| value | 0.721 |
+
+## eval mg: slot accuracy on 762 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 1.000 |
+| category | 1.000 |
+| setting | 1.000 |
+| value | 1.000 |
+
+## eval mgnoisy: slot accuracy on 762 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.857 |
+| category | 0.895 |
+| setting | 0.606 |
+| value | 0.606 |
+
+## eval mgnoisy2: slot accuracy on 762 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.867 |
+| category | 0.913 |
+| setting | 0.655 |
+| value | 0.655 |
+
+## eval mgnoisy3: slot accuracy on 762 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.915 |
+| category | 0.933 |
+| setting | 0.642 |
+| value | 0.642 |
+
+## eval mgnoisy4: slot accuracy on 762 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.932 |
+| category | 0.924 |
+| setting | 0.667 |
+| value | 0.667 |
+
