@@ -13,4 +13,5 @@ Rules, same as Hisab: no server, no analytics, nothing leaves the phone. Trainin
 - `MODEL_CARD.md`: what the model is, limits, licences.
 
 ## Status
-Baseline (character n-gram classifier): see `eval/report.md`. Weak classes: help, out_of_scope, add_income, query_spend. Next: more templates, Malayalam review by a native reader, a 0.5B LoRA option on Kaggle if option A is not enough.
+Current model: character n-gram + word classifier. See `eval/report.md`. 2026-12-02: 100% on the 1500-command held-out set (second held-out seed also 100%); the eval set is synthetic and still small, so real-world phrasing will be wider than this measures. Next: keep widening train and eval wording, Malayalam review by a native reader, a 0.5B LoRA option on Kaggle if option A stops improving first.
+
