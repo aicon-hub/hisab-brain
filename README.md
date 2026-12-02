@@ -13,5 +13,5 @@ Rules, same as Hisab: no server, no analytics, nothing leaves the phone. Trainin
 - `MODEL_CARD.md`: what the model is, limits, licences.
 
 ## Status
-Current model: character n-gram + word classifier. See `eval/report.md`. 2026-12-02: 100% on the 1500-command held-out set (second held-out seed also 100%); the eval set is synthetic and still small, so real-world phrasing will be wider than this measures. Next: keep widening train and eval wording, Malayalam review by a native reader, a 0.5B LoRA option on Kaggle if option A stops improving first.
+Current model: character n-gram + word classifier. See `eval/report.md`. 2026-12-02: 100% on both held-out sets, the original 1500-command one and a wider 2000-command set with fresh wording. The eval sets are synthetic and still small, so real-world phrasing will be wider than this measures. Next: keep widening train and eval wording, Malayalam review by a native reader, a 0.5B LoRA option on Kaggle if option A stops improving first.
 
