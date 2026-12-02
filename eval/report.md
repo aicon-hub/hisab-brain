@@ -202,7 +202,6 @@
 | query_spend | 1.000 |
 | set_setting | 1.000 |
 
-
 # Slot extraction
 
 ## eval: slot accuracy on 931 commands with slots
@@ -227,7 +226,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.828 |
+| amount_paise | 0.921 |
 | category | 0.951 |
 | setting | 0.979 |
 | value | 0.979 |
@@ -254,7 +253,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.857 |
+| amount_paise | 0.944 |
 | category | 0.952 |
 | setting | 0.967 |
 | value | 0.967 |
@@ -263,7 +262,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.840 |
+| amount_paise | 0.923 |
 | category | 0.964 |
 | setting | 0.983 |
 | value | 0.983 |
@@ -281,7 +280,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.835 |
+| amount_paise | 0.939 |
 | category | 0.963 |
 | setting | 1.000 |
 | value | 1.000 |
@@ -290,7 +289,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.815 |
+| amount_paise | 0.926 |
 | category | 0.970 |
 | setting | 1.000 |
 | value | 1.000 |
@@ -299,7 +298,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.741 |
+| amount_paise | 0.872 |
 | category | 0.970 |
 | setting | 1.000 |
 | value | 1.000 |
@@ -308,7 +307,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.828 |
+| amount_paise | 0.926 |
 | category | 0.961 |
 | setting | 1.000 |
 | value | 1.000 |
@@ -317,7 +316,7 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.791 |
+| amount_paise | 0.902 |
 | category | 0.954 |
 | setting | 1.000 |
 | value | 1.000 |
