@@ -1,11 +1,13 @@
-"""Option A: tiny intent classifier (character n-gram naive Bayes style, stdlib only).
+"""Option A: tiny intent classifier (character n-gram + word naive Bayes, stdlib only).
 Trains on data/train.jsonl, evaluates on data/eval/eval.jsonl, writes model.json and eval/report.md.
 Low confidence means "not a Hisab request"."""
 import json, math, sys, collections
 
 def grams(t):
     t = " " + t.lower() + " "
-    return [t[i:i+n] for n in (2, 3, 4) for i in range(len(t) - n + 1)]
+    out = [t[i:i+n] for n in (2, 3, 4) for i in range(len(t) - n + 1)]
+    out += ["w:" + w for w in t.split() if len(w) > 1]
+    return out
 
 def load(p): return [json.loads(l) for l in open(p, encoding="utf-8")]
 
@@ -37,4 +39,5 @@ if __name__ == "__main__":
     for l, (a, b) in bylang.items(): lines.append(f"- {l}: {a/b:.3f}")
     lines.append("\n| label | accuracy |\n|---|---|")
     for l in sorted(n): lines.append(f"| {l} | {ok[l]/n[l]:.3f} |")
+    import os; os.makedirs("eval", exist_ok=True)
     open("eval/report.md", "w").write("\n".join(lines) + "\n"); print("\n".join(lines))
