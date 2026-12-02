@@ -9,7 +9,8 @@ jobs:
         with: {python-version: "3.12"}
       - run: python data/generator/generate.py --seed 1 --n 16000 --noise-frac 0.75 --noise-passes 2 --out data/train.jsonl
       - run: python data/generator/generate.py --seed 2 --n 3000 --trainmg --out data/train_mg.jsonl
-      - run: cat data/train_mg.jsonl >> data/train.jsonl
+      - run: python data/generator/noise.py data/train_mg.jsonl data/train_mg_noisy.jsonl --seed 31
+      - run: cat data/train_mg.jsonl data/train_mg_noisy.jsonl >> data/train.jsonl
       - run: python data/generator/generate.py --seed 99 --n 1500 --eval --out data/eval/eval.jsonl
       - run: python data/generator/generate.py --seed 77 --n 2000 --evalwide --out data/eval/eval_wide.jsonl
       - run: python data/generator/noise.py data/eval/eval_wide.jsonl data/eval/eval_noisy.jsonl --seed 5
@@ -17,6 +18,10 @@ jobs:
       - run: python data/generator/noise.py data/eval/eval_wide.jsonl data/eval/eval_noisy3.jsonl --seed 7
       - run: python data/generator/noise.py data/eval/eval_wide.jsonl data/eval/eval_noisy8.jsonl --seed 8
       - run: python data/generator/generate.py --seed 55 --n 1200 --evalmg --out data/eval/eval_mg.jsonl
-      - run: python train/train_intent.py data/train.jsonl data/eval/eval.jsonl,data/eval/eval_wide.jsonl,data/eval/eval_noisy.jsonl,data/eval/eval_noisy2.jsonl,data/eval/eval_noisy3.jsonl,data/eval/eval_noisy8.jsonl,data/eval/eval_mg.jsonl
+      - run: python data/generator/noise.py data/eval/eval_mg.jsonl data/eval/eval_mgnoisy.jsonl --seed 21
+      - run: python data/generator/noise.py data/eval/eval_mg.jsonl data/eval/eval_mgnoisy2.jsonl --seed 22
+      - run: python data/generator/noise.py data/eval/eval_mg.jsonl data/eval/eval_mgnoisy3.jsonl --seed 23
+      - run: python data/generator/noise.py data/eval/eval_mg.jsonl data/eval/eval_mgnoisy4.jsonl --seed 24
+      - run: python train/train_intent.py data/train.jsonl data/eval/eval.jsonl,data/eval/eval_wide.jsonl,data/eval/eval_noisy.jsonl,data/eval/eval_noisy2.jsonl,data/eval/eval_noisy3.jsonl,data/eval/eval_noisy8.jsonl,data/eval/eval_mg.jsonl,data/eval/eval_mgnoisy.jsonl,data/eval/eval_mgnoisy2.jsonl,data/eval/eval_mgnoisy3.jsonl,data/eval/eval_mgnoisy4.jsonl
       - uses: actions/upload-artifact@v4
         with: {name: eval-report, path: eval/report.md}
