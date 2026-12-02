@@ -132,13 +132,41 @@ T = {
                    ("what is 25 plus 30", "രാവിലെ എന്റെ അമ്മയെ വിളിക്കൂ")],
  }}
 
+# Manglish (Malayalam in Latin script). Train and eval sets differ on purpose.
+MG = {
+ "train": {
+  "add_expense": ["{c} {a} roopa kazhinju", "{a} roopa {c}il poayi", "{c}kk {a} poyi"],
+  "add_income": ["{a} roopa kitti", "salary vannu {a}", "{p} {a} ayachu"],
+  "query_spend": ["{c} ethra {w}", "{c} chelavu kanikku", "{w} {c} ethra poyi"],
+  "query_balance": ["balance kanikku", "ethra baaki", "kaikayil ethra undu"],
+  "set_setting": ["{s} on akku", "{s} venam"],
+  "delete_filter": ["{c} delete cheyyu", "{c} entries neekku", "{c} maykku", "{c} ellam mayakku"],
+  "help": ["help venam", "entha cheyyan pattuka", "commands kanikku"],
+  "out_of_scope": ["pattu paadu", "joke parayuu", "weather engane"],
+ },
+ "eval": {
+  "add_expense": ["{c}yil {a} mutakki", "{a} {c} spent"],
+  "add_income": ["{a} income vannu", "enikku {a} kitti"],
+  "query_spend": ["{c} aake ethra {w}", "{c} ethra chelav ayi"],
+  "query_balance": ["baaki ethra", "balance entha"],
+  "set_setting": ["{s} ittu", "{s} cheyyu"],
+  "delete_filter": ["{c} maykkku", "{c} clear cheyyu"],
+  "help": ["sahayam", "ningalkku entha kazhiyum"],
+  "out_of_scope": ["cinema ticket book cheyyu", "kalavastha parayu"],
+ }}
+
 def make(rng, split):
-    label = rng.choice(list(T[split]))
-    en, ml = rng.choice(T[split][label])
-    lang = rng.choice(["en", "ml"])
-    tpl = en if lang == "en" else ml
+    mg_split = "eval" if split == "evalmg" else "train"
+    label = rng.choice(list(MG[mg_split] if split in ("trainmg", "evalmg") else T[split]))
+    if split in ("trainmg", "evalmg"):
+        lang = "mg"
+        tpl = rng.choice(MG[mg_split][label])
+    else:
+        en, ml = rng.choice(T[split][label])
+        lang = rng.choice(["en", "ml"])
+        tpl = en if lang == "en" else ml
     ci = rng.randrange(len(CATS)); wi = rng.randrange(len(WHEN)); si = rng.randrange(len(SETTINGS))
-    idx = 0 if lang == "en" else 1
+    idx = 0 if lang in ("en", "mg") else 1
     rupees = rng.choice([20, 45, 60, 120, 250, 499, 1200, 5000])
     text = tpl.format(a=rupees, c=CATS[ci][idx], w=WHEN[wi][idx], p=rng.choice(PEOPLE), s=SETTINGS[si][idx])
     slots = {}
@@ -152,10 +180,17 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=1); ap.add_argument("--n", type=int, default=5000)
     ap.add_argument("--out", required=True); ap.add_argument("--eval", action="store_true")
     ap.add_argument("--evalwide", action="store_true")
+    ap.add_argument("--evalmg", action="store_true")
+    ap.add_argument("--trainmg", action="store_true")
     ap.add_argument("--noise-frac", type=float, default=0.0,
                     help="fraction of train rows to typo-mutate (data augmentation)")
     a = ap.parse_args()
-    split = "evalwide" if a.evalwide else ("eval" if a.eval else "train")
+    if a.trainmg:
+        split = "trainmg"
+    elif a.evalmg:
+        split = "evalmg"
+    else:
+        split = "evalwide" if a.evalwide else ("eval" if a.eval else "train")
     rng = random.Random(a.seed)
     with open(a.out, "w", encoding="utf-8") as f:
         for _ in range(a.n):
