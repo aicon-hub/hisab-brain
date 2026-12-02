@@ -18,6 +18,12 @@ CATS = [("food", "ഭക്ഷണം"), ("tea", "ചായ"), ("travel", "യാ
         ("groceries", "പലചരക്ക്"), ("fuel", "പെട്രോൾ"), ("rent", "വാടക"), ("medicine", "മരുന്ന്")]
 PEOPLE = ["Anu", "Ravi", "Sana", "Joby", "Meera"]
 WHEN = [("today", "ഇന്ന്"), ("yesterday", "ഇന്നലെ"), ("this month", "ഈ മാസം"), ("last month", "കഴിഞ്ഞ മാസം")]
+NUMWORDS = {
+ "en": {20: "twenty", 45: "forty five", 60: "sixty", 120: "one twenty",
+        250: "two fifty", 499: "four ninety nine", 1200: "twelve hundred", 5000: "five thousand"},
+ "ml": {20: "ഇരുപത്", 45: "നാൽപ്പത്തിയഞ്ച്", 60: "അറുപത്", 120: "നൂറ്റിയിരുപത്",
+        250: "ഇരുനൂറ്റിയമ്പത്", 499: "നാനൂറ്റി തൊണ്ണൂറ്റിയൊമ്പത്", 1200: "ആയിരത്തിയിരുനൂറ്", 5000: "അയ്യായിരം"},
+}
 SETTINGS = [("dark theme", "ഡാർക്ക് തീം", "theme", "dark"), ("light theme", "ലൈറ്റ് തീം", "theme", "light"),
             ("reduce motion", "ആനിമേഷൻ കുറയ്ക്കുക", "reduce_motion", "on"),
             ("Malayalam", "മലയാളം", "language", "ml")]
@@ -159,14 +165,16 @@ MG = {
  "train": {
   "add_expense": ["{c} {a} roopa kazhinju", "{a} roopa {c}il poayi", "{c}kk {a} poyi",
                   "{c}yil {a} roopa poyi", "{a} {c}kk koduthu"],
-  "add_income": ["{a} roopa kitti", "salary vannu {a}", "{p} {a} ayachu"],
+  "add_income": ["{a} roopa kitti", "salary vannu {a}", "{p} {a} ayachu",
+                 "enikku {a} roopa vannu", "paisa {a} kitti"],
   "query_spend": ["{c} ethra {w}", "{c} chelavu kanikku", "{w} {c} ethra poyi"],
   "query_balance": ["balance kanikku", "ethra baaki", "kaikayil ethra undu",
-                    "mottham ethra", "kayyil ethra roopa"],
+                    "mottham ethra", "kayyil ethra roopa", "balance para"],
   "set_setting": ["{s} on akku", "{s} venam"],
   "delete_filter": ["{c} delete cheyyu", "{c} entries neekku", "{c} maykku", "{c} ellam mayakku"],
   "help": ["help venam", "entha cheyyan pattuka", "commands kanikku",
-           "enne sahayikkoo", "entha pani cheyyum", "sahayi kaanikku"],
+           "enne sahayikkoo", "entha pani cheyyum", "sahayi kaanikku",
+           "ningalkku entha pattum", "entha kazhiyum enikku"],
   "out_of_scope": ["pattu paadu", "joke parayuu", "weather engane",
                    "news parayu", "cricket score parayu", "kathha parayu"],
  },
@@ -194,7 +202,8 @@ def make(rng, split):
     ci = rng.randrange(len(CATS)); wi = rng.randrange(len(WHEN)); si = rng.randrange(len(SETTINGS))
     idx = 0 if lang in ("en", "mg") else 1
     rupees = rng.choice([20, 45, 60, 120, 250, 499, 1200, 5000])
-    text = tpl.format(a=rupees, c=CATS[ci][idx], w=WHEN[wi][idx], p=rng.choice(PEOPLE), s=SETTINGS[si][idx])
+    a_text = NUMWORDS[lang if lang == "ml" else "en"][rupees] if rng.random() < 0.25 else str(rupees)
+    text = tpl.format(a=a_text, c=CATS[ci][idx], w=WHEN[wi][idx], p=rng.choice(PEOPLE), s=SETTINGS[si][idx])
     slots = {}
     if label in ("add_expense", "add_income"): slots["amount_paise"] = rupees * 100
     if label in ("add_expense", "query_spend", "delete_filter"): slots["category"] = CATS[ci][0]
@@ -227,6 +236,7 @@ if __name__ == "__main__":
                 for _ in range(max(1, a.noise_passes)):
                     row["text"] = mutate(rng, row["text"])
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
 
 
 
