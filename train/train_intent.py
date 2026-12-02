@@ -43,7 +43,8 @@ if __name__ == "__main__":
         ev = load(path)
         ok, n, bylang = evaluate(m, ev)
         acc = sum(ok.values()) / len(ev)
-        label = "held-out set" if i == 0 else "wide held-out set"
+        import os as _os
+        label = _os.path.basename(path).replace(".jsonl", "").replace("_", " ")
         lines.append(f"## {label}: {acc:.3f} on {len(ev)} commands (different wording from training).\n")
         for l, (a, b) in bylang.items(): lines.append(f"- {l}: {a/b:.3f}")
         lines.append("\n| label | accuracy |\n|---|---|")
