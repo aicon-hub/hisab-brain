@@ -7,13 +7,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python data/generator/generate.py --seed 1 --n 12000 --noise-frac 0.5 --out data/train.jsonl
+      - run: python data/generator/generate.py --seed 1 --n 16000 --noise-frac 0.75 --noise-passes 2 --out data/train.jsonl
       - run: python data/generator/generate.py --seed 2 --n 3000 --trainmg --out data/train_mg.jsonl
       - run: cat data/train_mg.jsonl >> data/train.jsonl
       - run: python data/generator/generate.py --seed 99 --n 1500 --eval --out data/eval/eval.jsonl
       - run: python data/generator/generate.py --seed 77 --n 2000 --evalwide --out data/eval/eval_wide.jsonl
       - run: python data/generator/noise.py data/eval/eval_wide.jsonl data/eval/eval_noisy.jsonl --seed 5
+      - run: python data/generator/noise.py data/eval/eval_wide.jsonl data/eval/eval_noisy2.jsonl --seed 6
+      - run: python data/generator/noise.py data/eval/eval_wide.jsonl data/eval/eval_noisy3.jsonl --seed 7
       - run: python data/generator/generate.py --seed 55 --n 1200 --evalmg --out data/eval/eval_mg.jsonl
-      - run: python train/train_intent.py data/train.jsonl data/eval/eval.jsonl,data/eval/eval_wide.jsonl,data/eval/eval_noisy.jsonl,data/eval/eval_mg.jsonl
+      - run: python train/train_intent.py data/train.jsonl data/eval/eval.jsonl,data/eval/eval_wide.jsonl,data/eval/eval_noisy.jsonl,data/eval/eval_noisy2.jsonl,data/eval/eval_noisy3.jsonl,data/eval/eval_mg.jsonl
       - uses: actions/upload-artifact@v4
         with: {name: eval-report, path: eval/report.md}
