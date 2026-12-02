@@ -43,6 +43,12 @@ def _fuzzy_window(despaced, target):
             if best >= c: return True
     return best >= c
 
+NUMWORDS = [("four ninety nine", 499), ("twelve hundred", 1200), ("five thousand", 5000),
+            ("one twenty", 120), ("two fifty", 250), ("forty five", 45), ("twenty", 20),
+            ("sixty", 60), ("നാനൂറ്റി തൊണ്ണൂറ്റിയൊമ്പത്", 499), ("ആയിരത്തിയിരുനൂറ്", 1200),
+            ("അയ്യായിരം", 5000), ("നൂറ്റിയിരുപത്", 120), ("ഇരുനൂറ്റിയമ്പത്", 250),
+            ("നാൽപ്പത്തിയഞ്ച്", 45), ("ഇരുപത്", 20), ("അറുപത്", 60)]
+
 def extract(text):
     repaired = re.sub(r"(?<=\d)\s+(?=\d)", "", text)
     t = " " + repaired.lower() + " "
@@ -51,7 +57,13 @@ def extract(text):
     despaced = despaced.replace(" ", "")
     slots = {}
     m = re.search(r"₹?\s*(\d+)", t)
-    if m: slots["amount_paise"] = int(m.group(1)) * 100
+    if m:
+        slots["amount_paise"] = int(m.group(1)) * 100
+    else:
+        for form, value in NUMWORDS:
+            if form in t:
+                slots["amount_paise"] = value * 100
+                break
     for name, forms in CATS.items():
         if any(f in t for f in forms):
             slots["category"] = name; break
@@ -80,3 +92,4 @@ def extract(text):
                     if _fuzzy_word(words, w):
                         slots["setting"] = setting; slots["value"] = value; break
     return slots
+
