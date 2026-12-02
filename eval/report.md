@@ -96,6 +96,22 @@
 | query_spend | 1.000 |
 | set_setting | 1.000 |
 
+## eval noisy43: 0.997 on 2000 commands (different wording from training).
+
+- en: 0.998
+- ml: 0.995
+
+| label | accuracy |
+|---|---|
+| add_expense | 1.000 |
+| add_income | 1.000 |
+| delete_filter | 0.996 |
+| help | 0.992 |
+| out_of_scope | 0.985 |
+| query_balance | 1.000 |
+| query_spend | 1.000 |
+| set_setting | 1.000 |
+
 ## eval mg: 1.000 on 1200 commands (different wording from training).
 
 - mg: 1.000
@@ -171,6 +187,21 @@
 | query_spend | 1.000 |
 | set_setting | 1.000 |
 
+## eval mgnoisy43: 0.993 on 1200 commands (different wording from training).
+
+- mg: 0.993
+
+| label | accuracy |
+|---|---|
+| add_expense | 1.000 |
+| add_income | 0.980 |
+| delete_filter | 1.000 |
+| help | 0.974 |
+| out_of_scope | 1.000 |
+| query_balance | 0.992 |
+| query_spend | 1.000 |
+| set_setting | 1.000 |
+
 
 # Slot extraction
 
@@ -196,37 +227,47 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.891 |
-| category | 0.866 |
-| setting | 0.709 |
-| value | 0.709 |
+| amount_paise | 0.916 |
+| category | 0.937 |
+| setting | 0.980 |
+| value | 0.980 |
 
 ## eval noisy2: slot accuracy on 1251 commands with slots
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.896 |
-| category | 0.896 |
-| setting | 0.729 |
-| value | 0.729 |
+| amount_paise | 0.916 |
+| category | 0.959 |
+| setting | 0.988 |
+| value | 0.988 |
 
 ## eval noisy3: slot accuracy on 1251 commands with slots
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.893 |
-| category | 0.894 |
-| setting | 0.749 |
-| value | 0.749 |
+| amount_paise | 0.918 |
+| category | 0.959 |
+| setting | 0.972 |
+| value | 0.972 |
 
 ## eval noisy8: slot accuracy on 1251 commands with slots
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.906 |
-| category | 0.902 |
-| setting | 0.721 |
-| value | 0.721 |
+| amount_paise | 0.930 |
+| category | 0.953 |
+| setting | 0.980 |
+| value | 0.980 |
+
+## eval noisy43: slot accuracy on 1251 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.934 |
+| category | 0.946 |
+| setting | 0.980 |
+| value | 0.980 |
+
 
 ## eval mg: slot accuracy on 762 commands with slots
 
@@ -241,35 +282,44 @@
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.857 |
-| category | 0.895 |
-| setting | 0.606 |
-| value | 0.606 |
+| amount_paise | 0.894 |
+| category | 0.951 |
+| setting | 1.000 |
+| value | 1.000 |
 
 ## eval mgnoisy2: slot accuracy on 762 commands with slots
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.867 |
-| category | 0.913 |
-| setting | 0.655 |
-| value | 0.655 |
+| amount_paise | 0.911 |
+| category | 0.969 |
+| setting | 1.000 |
+| value | 1.000 |
 
 ## eval mgnoisy3: slot accuracy on 762 commands with slots
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.915 |
-| category | 0.933 |
-| setting | 0.642 |
-| value | 0.642 |
+| amount_paise | 0.942 |
+| category | 0.969 |
+| setting | 1.000 |
+| value | 1.000 |
 
 ## eval mgnoisy4: slot accuracy on 762 commands with slots
 
 | slot | accuracy |
 |---|---|
-| amount_paise | 0.932 |
-| category | 0.924 |
-| setting | 0.667 |
-| value | 0.667 |
+| amount_paise | 0.949 |
+| category | 0.973 |
+| setting | 1.000 |
+| value | 1.000 |
+
+## eval mgnoisy43: slot accuracy on 762 commands with slots
+
+| slot | accuracy |
+|---|---|
+| amount_paise | 0.904 |
+| category | 0.978 |
+| setting | 1.000 |
+| value | 1.000 |
 
